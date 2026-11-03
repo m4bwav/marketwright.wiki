@@ -31,7 +31,7 @@ python skills/marketwright/scripts/mkw.py --version
 ```
 
 ```text
-mkw.py 0.1.1
+mkw.py 0.2.0
 ```
 
 Next: [Commands](Commands).
