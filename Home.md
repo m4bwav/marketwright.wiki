@@ -2,11 +2,11 @@ marketwright is a Claude Code plugin for marketing an indie game honestly. It wr
 
 ## What it does
 
-- **Launch plan**: audience and hook, where the genre's players gather, and a dated timeline from the store page to release (Next Fest, demo, themed fests, launch discount), sized to the hours you have.
-- **Store page review**: capsule sizes and capsule text, tags, short description, screenshots, trailer and the AI disclosure, each finding tied to Valve's written rule.
-- **Trailer plan**: the hook in the first seconds, gameplay first, a cut list from your clips, GIFs and vertical cuts.
-- **Reach**: communities by genre with their self-promotion rules, press kit contents, creator and press emails, devlogs and a post calendar.
-- **Roblox**: discovery there works differently, and the plan says how.
+- Launch plan: audience and hook, where the genre's players gather, and a dated timeline from the store page to release (Next Fest, demo, themed fests, launch discount), sized to the hours you have.
+- Store page review: capsule sizes and capsule text, tags, short description, screenshots, trailer and the AI disclosure, each finding tied to Valve's written rule.
+- Trailer plan: the hook in the first seconds, gameplay first, a cut list from your clips, GIFs and vertical cuts.
+- Reach: communities by genre with their self-promotion rules, press kit contents, creator and press emails, devlogs and a post calendar.
+- Roblox: discovery there works differently, and the plan says how.
 
 ## Pages
 
