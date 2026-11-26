@@ -1,4 +1,4 @@
-marketwright is a Claude Code plugin for marketing an indie game honestly. It writes a launch plan, reviews a Steam store page, plans a trailer from your gameplay clips and says where to post, and every plan goes through an ethics check before you see it. It drafts. You post.
+marketwright is an agent plugin for marketing an indie game honestly. It writes a launch plan, reviews a Steam store page, plans a trailer from your gameplay clips and says where to post, and every plan goes through an ethics check before you see it. It drafts. You post.
 
 ## What it does
 
