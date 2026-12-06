@@ -1,6 +1,8 @@
 **[marketwright](Home)**
 
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Troubleshooting](Troubleshooting)
 - [Commands](Commands)
 - [The ethics line](The-Ethics-Line)
 - [Numbers and sources](Numbers-and-Sources)
