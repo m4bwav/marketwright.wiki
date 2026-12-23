@@ -12,6 +12,7 @@ marketwright is an agent plugin for marketing an indie game honestly. It writes 
 
 - [Getting started](Getting-Started): install it and ask for your first plan.
 - [Commands](Commands): `mkw.py`, the command-line half, with real output for every command.
+- [Command list](Command-List): every command of `mkw.py` 0.4.10 with its options, from the tool's own help.
 - [The ethics line](The-Ethics-Line): what it refuses and what it offers instead.
 - [Numbers and sources](Numbers-and-Sources): where every figure comes from and why none is a forecast.
 - [FAQ](FAQ)
